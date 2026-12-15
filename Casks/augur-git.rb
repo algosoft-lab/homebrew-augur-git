@@ -1,8 +1,8 @@
 cask "augur-git" do
-  version "0.1.1-nightly.44"
-  sha256 "9f78bf08df8e7e7ab3432e316d0cea10b8ed73909991200f698b2887f7ad3efa"
+  version "0.1.1-nightly.45"
+  sha256 "31b35ec3365181fb9cea27881fef70ce21eae7ca8a1b3ba4ba68d8844243bb21"
 
-  url "https://github.com/algosoft-lab/augur-git/releases/download/tauri-nightly-0.1.1-nightly.44/augur-git-tauri-macos-arm64-0.1.1-nightly.44.dmg"
+  url "https://github.com/algosoft-lab/augur-git/releases/download/tauri-nightly-0.1.1-nightly.45/augur-git-tauri-macos-arm64-0.1.1-nightly.45.dmg"
   name "Augur Git"
   desc "Review-first desktop Git client"
   homepage "https://github.com/algosoft-lab/augur-git"
